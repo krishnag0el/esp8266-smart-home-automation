@@ -1,0 +1,19 @@
+# Arduino build files
+build/
+*.elf
+*.hex
+*.bin
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Python temporary files
+__pycache__/
+*.pyc
